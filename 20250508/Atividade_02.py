@@ -1,0 +1,5 @@
+nome = str ("Yago")
+idade = int (16)
+altura = float (1.76)
+estudante = bool(True)
+print ("Nome:", nome,"idade:", idade,"altura",altura,"estudante:", estudante, sep="_")
